@@ -1,0 +1,41 @@
+{
+  "name": "ruleburn",
+  "version": "0.1.0",
+  "description": "Audit CLAUDE.md, AGENTS.md, .cursorrules, and copilot-instructions.md for token bloat, dead file paths, missing scripts, duplicates, and conflicting rules.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Prince Jain <princejain756@gmail.com>",
+  "bin": {
+    "ruleburn": "bin/ruleburn.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/ruleburn.test.mjs"
+  },
+  "keywords": [
+    "claude",
+    "claude-md",
+    "agents-md",
+    "cursorrules",
+    "ai-agents",
+    "linter",
+    "tokens",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/princejain756/ruleburn.git"
+  },
+  "homepage": "https://github.com/princejain756/ruleburn#readme",
+  "bugs": {
+    "url": "https://github.com/princejain756/ruleburn/issues"
+  }
+}
